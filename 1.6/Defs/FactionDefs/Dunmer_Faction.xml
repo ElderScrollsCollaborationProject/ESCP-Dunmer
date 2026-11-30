@@ -17,7 +17,7 @@
         <canSiege>true</canSiege>
         <canStageAttacks>true</canStageAttacks>
         <leaderTitle>Archmaster</leaderTitle>
-        <factionIconPath>World/WorldObjects/Expanding/Empire</factionIconPath>
+        <factionIconPath>World/WorldObjects/Expanding/ESCP_DunmerSettlementHonourable</factionIconPath>
         <techLevel>Medieval</techLevel>
         <fixedName>House Redoran</fixedName>
         <allowedCultures>
