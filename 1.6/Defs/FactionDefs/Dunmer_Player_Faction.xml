@@ -11,7 +11,7 @@
         <pawnSingular>Dunmer</pawnSingular>
         <pawnsPlural>Dunmer</pawnsPlural>
         <leaderTitle>Councilor</leaderTitle>
-        <factionIconPath>World/WorldObjects/Expanding/Empire</factionIconPath>
+        <factionIconPath>World/WorldObjects/Expanding/ESCP_DunmerAshlanderSettlement</factionIconPath>
         <colorSpectrum>
             <li>(0.55, 0.15, 0.12)</li>
         </colorSpectrum>
